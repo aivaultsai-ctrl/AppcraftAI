@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #020617;
+  --color-surface: #0f172a;
+  --color-surface-hover: #1e293b;
+  --color-primary: #8b5cf6;
+  --color-primary-hover: #7c3aed;
+  --color-accent: #ec4899;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --background-image-gradient-primary: linear-gradient(135deg, #8b5cf6 0%, #6366f1 100%);
+  --background-image-gradient-accent: linear-gradient(135deg, #ec4899 0%, #d946ef 100%);
+}
+
+@layer base {
+  body {
+    @apply bg-background text-slate-100 font-sans;
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  #root {
+    height: 100%;
+  }
+}
+
+@layer utilities {
+  .bg-dot-pattern {
+    background-color: #020617;
+    background-image: radial-gradient(#334155 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent; 
+}
+::-webkit-scrollbar-thumb {
+  background: #334155; 
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #475569; 
+}
